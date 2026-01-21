@@ -39,3 +39,16 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Screenshots and temp files
+screenshot_*.png
+avatar_editor_final.png
+*.apk
+temp/
+temp_*.txt
+nul
+
+# Claude Code config (local)
+.claude-flow/
+.claude/
+.mcp.json
